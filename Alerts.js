@@ -8,13 +8,18 @@ function syncMarketDataFromGithub() {
   var repo = settings.github_repo || 'jempurich/market-pulse';
   var token = PropertiesService.getScriptProperties().getProperty('GITHUB_TOKEN');
 
-  var url = 'https://api.github.com/repos/' + repo + '/contents/data/latest.json';
-  var headers = {
-    'Accept': 'application/vnd.github.v3.raw',
-    'User-Agent': 'MarketPulse-GAS'
-  };
+  var url, headers;
   if (token) {
-    headers['Authorization'] = 'Bearer ' + token;
+    url = 'https://api.github.com/repos/' + repo + '/contents/data/latest.json';
+    headers = {
+      'Accept': 'application/vnd.github.v3.raw',
+      'Authorization': 'Bearer ' + token,
+      'User-Agent': 'MarketPulse-GAS'
+    };
+  } else {
+    // Use raw.githubusercontent.com CDN for public repos (no API rate limit on GAS shared IPs)
+    url = 'https://raw.githubusercontent.com/' + repo + '/main/data/latest.json?t=' + Date.now();
+    headers = { 'User-Agent': 'MarketPulse-GAS' };
   }
 
   var resp = UrlFetchApp.fetch(url, {
