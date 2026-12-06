@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:48:19Z",
+  "generated_at": "2026-12-06T02:37:40Z",
   "market_date": "2026-12-04",
   "regime": {
     "zone": "NEUTRAL",
@@ -29,339 +29,24 @@
   },
   "uptrend": {
     "latest_date": "2026-12-04",
-    "score": 64.7,
+    "score": 76.6,
     "overall_ratio": 17.6,
     "overall_trend": "up",
-    "uptrend_sectors": 81,
-    "total_sectors": 158,
+    "uptrend_sectors": 10,
+    "total_sectors": 11,
     "sectors": [
       {
-        "name": "ind_reithotelmotel",
-        "group": "Other",
-        "ratio": 80.0,
-        "trend": "Up",
-        "slope": "+0.0400",
-        "cat": "lead",
-        "badge": "นำตลาด #1"
-      },
-      {
-        "name": "ind_lodging",
-        "group": "Other",
-        "ratio": 66.7,
-        "trend": "Up",
-        "slope": "+0.0444",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_consultingservices",
-        "group": "Other",
-        "ratio": 60.0,
-        "trend": "Up",
-        "slope": "+0.0457",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_insurancebrokers",
-        "group": "Other",
-        "ratio": 60.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_fooddistribution",
-        "group": "Other",
-        "ratio": 57.1,
-        "trend": "Up",
-        "slope": "+0.0286",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_discountstores",
-        "group": "Other",
-        "ratio": 55.6,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_drugmanufacturersspecialtygeneric",
-        "group": "Other",
-        "ratio": 53.8,
-        "trend": "Up",
-        "slope": "+0.0168",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_medicaldistribution",
-        "group": "Other",
-        "ratio": 50.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_paperpaperproducts",
-        "group": "Other",
-        "ratio": 50.0,
-        "trend": "Up",
-        "slope": "+0.0500",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_securityprotectionservices",
-        "group": "Other",
-        "ratio": 50.0,
-        "trend": "Up",
-        "slope": "+0.0250",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_softwareinfrastructure",
-        "group": "Other",
-        "ratio": 46.3,
-        "trend": "Up",
-        "slope": "+0.0282",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_householdpersonalproducts",
-        "group": "Other",
-        "ratio": 42.9,
-        "trend": "Up",
-        "slope": "+0.0214",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_diagnosticsresearch",
-        "group": "Other",
-        "ratio": 41.4,
-        "trend": "Up",
-        "slope": "+0.0241",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_drugmanufacturersgeneral",
-        "group": "Other",
-        "ratio": 40.0,
-        "trend": "Up",
-        "slope": "+0.0333",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_electronicgamingmultimedia",
-        "group": "Other",
-        "ratio": 40.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_marineshipping",
-        "group": "Other",
-        "ratio": 40.0,
-        "trend": "Up",
-        "slope": "+0.0333",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_advertisingagencies",
-        "group": "Other",
-        "ratio": 38.5,
-        "trend": "Up",
-        "slope": "+0.0154",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_entertainment",
-        "group": "Other",
-        "ratio": 38.5,
-        "trend": "Down",
-        "slope": "-0.0023",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_informationtechnologyservices",
-        "group": "Other",
-        "ratio": 37.8,
-        "trend": "Up",
-        "slope": "+0.0231",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_railroads",
-        "group": "Other",
-        "ratio": 37.5,
-        "trend": "Up",
-        "slope": "+0.0375",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_financialdatastockexchanges",
-        "group": "Other",
-        "ratio": 36.4,
-        "trend": "Up",
-        "slope": "+0.0182",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_rentalleasingservices",
-        "group": "Other",
-        "ratio": 35.3,
-        "trend": "Up",
-        "slope": "+0.0228",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_scientifictechnicalinstruments",
-        "group": "Other",
-        "ratio": 35.3,
-        "trend": "Up",
-        "slope": "+0.0235",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_restaurants",
-        "group": "Other",
-        "ratio": 34.5,
-        "trend": "Up",
-        "slope": "+0.0145",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_softwareapplication",
-        "group": "Other",
-        "ratio": 33.7,
-        "trend": "Up",
-        "slope": "+0.0170",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_apparelmanufacturing",
-        "group": "Other",
-        "ratio": 33.3,
-        "trend": "Up",
-        "slope": "+0.0167",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_departmentstores",
-        "group": "Other",
-        "ratio": 33.3,
-        "trend": "Up",
-        "slope": "+0.0333",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_pollutiontreatmentcontrols",
-        "group": "Other",
-        "ratio": 33.3,
-        "trend": "Down",
-        "slope": "-0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_realestatedevelopment",
-        "group": "Other",
-        "ratio": 33.3,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "sec_healthcare",
-        "group": "Other",
+        "name": "Healthcare",
+        "group": "Defensive",
         "ratio": 30.9,
         "trend": "Up",
         "slope": "+0.0133",
         "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
+        "badge": "นำตลาด #1"
       },
       {
-        "name": "ind_biotechnology",
-        "group": "Other",
-        "ratio": 28.9,
-        "trend": "Up",
-        "slope": "+0.0157",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_medicaldevices",
-        "group": "Other",
-        "ratio": 28.8,
-        "trend": "Up",
-        "slope": "+0.0014",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_footwearaccessories",
-        "group": "Other",
-        "ratio": 28.6,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_integratedfreightlogistics",
-        "group": "Other",
-        "ratio": 28.6,
-        "trend": "Up",
-        "slope": "+0.0209",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_oilgasdrilling",
-        "group": "Other",
-        "ratio": 28.6,
-        "trend": "Up",
-        "slope": "+0.0286",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_reithealthcarefacilities",
-        "group": "Other",
-        "ratio": 28.6,
-        "trend": "Up",
-        "slope": "+0.0214",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "sec_technology",
-        "group": "Other",
+        "name": "Technology",
+        "group": "Cyclical",
         "ratio": 27.5,
         "trend": "Up",
         "slope": "+0.0160",
@@ -369,134 +54,8 @@
         "badge": "กลุ่มนำตลาด"
       },
       {
-        "name": "ind_beveragesnonalcoholic",
-        "group": "Other",
-        "ratio": 27.3,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_medicalcarefacilities",
-        "group": "Other",
-        "ratio": 26.7,
-        "trend": "Up",
-        "slope": "+0.0060",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_oilgasmidstream",
-        "group": "Other",
-        "ratio": 25.6,
-        "trend": "Up",
-        "slope": "+0.0256",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_beverageswineriesdistilleries",
-        "group": "Other",
-        "ratio": 25.0,
-        "trend": "Down",
-        "slope": "-0.0500",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_consumerelectronics",
-        "group": "Other",
-        "ratio": 25.0,
-        "trend": "Down",
-        "slope": "-0.0250",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_travelservices",
-        "group": "Other",
-        "ratio": 25.0,
-        "trend": "Up",
-        "slope": "+0.0250",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_utilitiesregulatedwater",
-        "group": "Other",
-        "ratio": 25.0,
-        "trend": "Up",
-        "slope": "+0.0250",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_medicalinstrumentssupplies",
-        "group": "Other",
-        "ratio": 23.3,
-        "trend": "Up",
-        "slope": "+0.0067",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_leisure",
-        "group": "Other",
-        "ratio": 23.1,
-        "trend": "Down",
-        "slope": "-0.0077",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_communicationequipment",
-        "group": "Other",
-        "ratio": 22.7,
-        "trend": "Up",
-        "slope": "+0.0136",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_specialtybusinessservices",
-        "group": "Other",
-        "ratio": 22.7,
-        "trend": "Up",
-        "slope": "+0.0177",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_automanufacturers",
-        "group": "Other",
-        "ratio": 22.2,
-        "trend": "Up",
-        "slope": "+0.0222",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_healthcareplans",
-        "group": "Other",
-        "ratio": 22.2,
-        "trend": "Up",
-        "slope": "+0.0111",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_wastemanagement",
-        "group": "Other",
-        "ratio": 22.2,
-        "trend": "Down",
-        "slope": "-0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "sec_consumerdefensive",
-        "group": "Other",
+        "name": "Consumer Defensive",
+        "group": "Defensive",
         "ratio": 21.7,
         "trend": "Up",
         "slope": "+0.0049",
@@ -504,17 +63,8 @@
         "badge": "กลุ่มนำตลาด"
       },
       {
-        "name": "ind_computerhardware",
-        "group": "Other",
-        "ratio": 21.4,
-        "trend": "Up",
-        "slope": "+0.0137",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "sec_communicationservices",
-        "group": "Other",
+        "name": "Communication Services",
+        "group": "Cyclical",
         "ratio": 21.4,
         "trend": "Up",
         "slope": "+0.0029",
@@ -522,53 +72,8 @@
         "badge": "กลุ่มนำตลาด"
       },
       {
-        "name": "ind_industrialdistribution",
-        "group": "Other",
-        "ratio": 21.1,
-        "trend": "Up",
-        "slope": "+0.0158",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_specialtyretail",
-        "group": "Other",
-        "ratio": 21.1,
-        "trend": "Up",
-        "slope": "+0.0020",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_healthinformationservices",
-        "group": "Other",
-        "ratio": 20.0,
-        "trend": "Up",
-        "slope": "+0.0150",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_steel",
-        "group": "Other",
-        "ratio": 20.0,
-        "trend": "Up",
-        "slope": "+0.0200",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "ind_tobacco",
-        "group": "Other",
-        "ratio": 20.0,
-        "trend": "Up",
-        "slope": "+0.0200",
-        "cat": "lead",
-        "badge": "กลุ่มนำตลาด"
-      },
-      {
-        "name": "sec_industrials",
-        "group": "Other",
+        "name": "Industrials",
+        "group": "Cyclical",
         "ratio": 19.4,
         "trend": "Up",
         "slope": "+0.0118",
@@ -576,53 +81,8 @@
         "badge": "กลุ่มนำตลาด"
       },
       {
-        "name": "ind_farmheavyconstructionmachinery",
-        "group": "Other",
-        "ratio": 18.8,
-        "trend": "Up",
-        "slope": "+0.0125",
-        "cat": "normal",
-        "badge": "ปกติ (Up)"
-      },
-      {
-        "name": "ind_airlines",
-        "group": "Other",
-        "ratio": 18.2,
-        "trend": "Up",
-        "slope": "+0.0091",
-        "cat": "normal",
-        "badge": "ปกติ (Up)"
-      },
-      {
-        "name": "ind_furnishingsfixturesappliances",
-        "group": "Other",
-        "ratio": 18.2,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_buildingproductsequipment",
-        "group": "Other",
-        "ratio": 17.4,
-        "trend": "Up",
-        "slope": "+0.0087",
-        "cat": "normal",
-        "badge": "ปกติ (Up)"
-      },
-      {
-        "name": "ind_insurancereinsurance",
-        "group": "Other",
-        "ratio": 16.7,
-        "trend": "Down",
-        "slope": "-0.0333",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "sec_consumercyclical",
-        "group": "Other",
+        "name": "Consumer Cyclical",
+        "group": "Cyclical",
         "ratio": 16.7,
         "trend": "Up",
         "slope": "+0.0052",
@@ -630,8 +90,8 @@
         "badge": "ปกติ (Up)"
       },
       {
-        "name": "sec_realestate",
-        "group": "Other",
+        "name": "Real Estate",
+        "group": "Defensive",
         "ratio": 16.0,
         "trend": "Up",
         "slope": "+0.0065",
@@ -639,143 +99,8 @@
         "badge": "ปกติ (Up)"
       },
       {
-        "name": "ind_insurancepropertycasualty",
-        "group": "Other",
-        "ratio": 15.4,
-        "trend": "Down",
-        "slope": "-0.0170",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_specialtyindustrialmachinery",
-        "group": "Other",
-        "ratio": 14.9,
-        "trend": "Up",
-        "slope": "+0.0106",
-        "cat": "normal",
-        "badge": "ปกติ (Up)"
-      },
-      {
-        "name": "ind_packagedfoods",
-        "group": "Other",
-        "ratio": 14.7,
-        "trend": "Up",
-        "slope": "+0.0053",
-        "cat": "normal",
-        "badge": "ปกติ (Up)"
-      },
-      {
-        "name": "ind_electronicscomputerdistribution",
-        "group": "Other",
-        "ratio": 14.3,
-        "trend": "Up",
-        "slope": "+0.0000",
-        "cat": "normal",
-        "badge": "ปกติ (Up)"
-      },
-      {
-        "name": "ind_realestateservices",
-        "group": "Other",
-        "ratio": 14.3,
-        "trend": "Up",
-        "slope": "+0.0052",
-        "cat": "normal",
-        "badge": "ปกติ (Up)"
-      },
-      {
-        "name": "ind_residentialconstruction",
-        "group": "Other",
-        "ratio": 14.3,
-        "trend": "Down",
-        "slope": "-0.0011",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_toolsaccessories",
-        "group": "Other",
-        "ratio": 14.3,
-        "trend": "Up",
-        "slope": "+0.0143",
-        "cat": "normal",
-        "badge": "ปกติ (Up)"
-      },
-      {
-        "name": "ind_utilitiesindependentpowerproducers",
-        "group": "Other",
-        "ratio": 14.3,
-        "trend": "Up",
-        "slope": "+0.0143",
-        "cat": "normal",
-        "badge": "ปกติ (Up)"
-      },
-      {
-        "name": "ind_oilgasequipmentservices",
-        "group": "Other",
-        "ratio": 13.8,
-        "trend": "Up",
-        "slope": "+0.0138",
-        "cat": "normal",
-        "badge": "ปกติ (Up)"
-      },
-      {
-        "name": "ind_internetcontentinformation",
-        "group": "Other",
-        "ratio": 13.6,
-        "trend": "Up",
-        "slope": "+0.0045",
-        "cat": "normal",
-        "badge": "ปกติ (Up)"
-      },
-      {
-        "name": "ind_electricalequipmentparts",
-        "group": "Other",
-        "ratio": 13.3,
-        "trend": "Down",
-        "slope": "-0.0010",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_capitalmarkets",
-        "group": "Other",
-        "ratio": 13.2,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_aerospacedefense",
-        "group": "Other",
-        "ratio": 12.5,
-        "trend": "Up",
-        "slope": "+0.0089",
-        "cat": "normal",
-        "badge": "ปกติ (Up)"
-      },
-      {
-        "name": "ind_chemicals",
-        "group": "Other",
-        "ratio": 12.5,
-        "trend": "Up",
-        "slope": "+0.0125",
-        "cat": "normal",
-        "badge": "ปกติ (Up)"
-      },
-      {
-        "name": "ind_personalservices",
-        "group": "Other",
-        "ratio": 12.5,
-        "trend": "Up",
-        "slope": "+0.0125",
-        "cat": "normal",
-        "badge": "ปกติ (Up)"
-      },
-      {
-        "name": "sec_energy",
-        "group": "Other",
+        "name": "Energy",
+        "group": "Commodity",
         "ratio": 12.4,
         "trend": "Up",
         "slope": "+0.0124",
@@ -783,125 +108,8 @@
         "badge": "ปกติ (Up)"
       },
       {
-        "name": "ind_specialtychemicals",
-        "group": "Other",
-        "ratio": 10.8,
-        "trend": "Up",
-        "slope": "+0.0108",
-        "cat": "normal",
-        "badge": "ปกติ (Up)"
-      },
-      {
-        "name": "ind_engineeringconstruction",
-        "group": "Other",
-        "ratio": 10.7,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_reitoffice",
-        "group": "Other",
-        "ratio": 10.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_conglomerates",
-        "group": "Other",
-        "ratio": 9.1,
-        "trend": "Down",
-        "slope": "-0.0091",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_metalfabrication",
-        "group": "Other",
-        "ratio": 9.1,
-        "trend": "Up",
-        "slope": "+0.0091",
-        "cat": "rebound",
-        "badge": "Oversold / หันขึ้น"
-      },
-      {
-        "name": "ind_resortscasinos",
-        "group": "Other",
-        "ratio": 9.1,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_assetmanagement",
-        "group": "Other",
-        "ratio": 9.0,
-        "trend": "Up",
-        "slope": "+0.0074",
-        "cat": "rebound",
-        "badge": "Oversold / หันขึ้น"
-      },
-      {
-        "name": "ind_reitretail",
-        "group": "Other",
-        "ratio": 8.7,
-        "trend": "Up",
-        "slope": "+0.0087",
-        "cat": "rebound",
-        "badge": "Oversold / หันขึ้น"
-      },
-      {
-        "name": "ind_autotruckdealerships",
-        "group": "Other",
-        "ratio": 8.3,
-        "trend": "Up",
-        "slope": "+0.0083",
-        "cat": "rebound",
-        "badge": "Oversold / หันขึ้น"
-      },
-      {
-        "name": "ind_trucking",
-        "group": "Other",
-        "ratio": 8.3,
-        "trend": "Up",
-        "slope": "+0.0083",
-        "cat": "rebound",
-        "badge": "Oversold / หันขึ้น"
-      },
-      {
-        "name": "ind_educationtrainingservices",
-        "group": "Other",
-        "ratio": 7.7,
-        "trend": "Up",
-        "slope": "+0.0077",
-        "cat": "rebound",
-        "badge": "Oversold / หันขึ้น"
-      },
-      {
-        "name": "ind_electroniccomponents",
-        "group": "Other",
-        "ratio": 7.7,
-        "trend": "Up",
-        "slope": "+0.0077",
-        "cat": "rebound",
-        "badge": "Oversold / หันขึ้น"
-      },
-      {
-        "name": "ind_reitindustrial",
-        "group": "Other",
-        "ratio": 7.7,
-        "trend": "Down",
-        "slope": "-0.0077",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "sec_basicmaterials",
-        "group": "Other",
+        "name": "Basic Materials",
+        "group": "Commodity",
         "ratio": 7.2,
         "trend": "Up",
         "slope": "+0.0072",
@@ -909,53 +117,8 @@
         "badge": "Oversold / หันขึ้น"
       },
       {
-        "name": "ind_reitspecialty",
-        "group": "Other",
-        "ratio": 7.1,
-        "trend": "Up",
-        "slope": "+0.0071",
-        "cat": "rebound",
-        "badge": "Oversold / หันขึ้น"
-      },
-      {
-        "name": "ind_packagingcontainers",
-        "group": "Other",
-        "ratio": 6.7,
-        "trend": "Up",
-        "slope": "+0.0067",
-        "cat": "rebound",
-        "badge": "Oversold / หันขึ้น"
-      },
-      {
-        "name": "ind_reitresidential",
-        "group": "Other",
-        "ratio": 6.7,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_gold",
-        "group": "Other",
-        "ratio": 6.5,
-        "trend": "Up",
-        "slope": "+0.0065",
-        "cat": "rebound",
-        "badge": "Oversold / หันขึ้น"
-      },
-      {
-        "name": "ind_telecomservices",
-        "group": "Other",
-        "ratio": 6.5,
-        "trend": "Up",
-        "slope": "+0.0031",
-        "cat": "rebound",
-        "badge": "Oversold / หันขึ้น"
-      },
-      {
-        "name": "sec_financial",
-        "group": "Other",
+        "name": "Financial",
+        "group": "Cyclical",
         "ratio": 5.8,
         "trend": "Down",
         "slope": "-0.0013",
@@ -963,499 +126,13 @@
         "badge": "ขาลง (หลีกเลี่ยง)"
       },
       {
-        "name": "ind_apparelretail",
-        "group": "Other",
-        "ratio": 5.6,
-        "trend": "Down",
-        "slope": "-0.0050",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_internetretail",
-        "group": "Other",
-        "ratio": 5.6,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_oilgasep",
-        "group": "Other",
-        "ratio": 5.0,
-        "trend": "Up",
-        "slope": "+0.0050",
-        "cat": "rebound",
-        "badge": "Oversold / หันขึ้น"
-      },
-      {
-        "name": "ind_semiconductors",
-        "group": "Other",
-        "ratio": 4.2,
-        "trend": "Up",
-        "slope": "+0.0042",
-        "cat": "rebound",
-        "badge": "Oversold / หันขึ้น"
-      },
-      {
-        "name": "sec_utilities",
-        "group": "Other",
+        "name": "Utilities",
+        "group": "Defensive",
         "ratio": 3.9,
         "trend": "Up",
         "slope": "+0.0026",
         "cat": "rebound",
         "badge": "Oversold / หันขึ้น"
-      },
-      {
-        "name": "ind_semiconductorequipmentmaterials",
-        "group": "Other",
-        "ratio": 3.8,
-        "trend": "Up",
-        "slope": "+0.0038",
-        "cat": "rebound",
-        "badge": "Oversold / หันขึ้น"
-      },
-      {
-        "name": "ind_autoparts",
-        "group": "Other",
-        "ratio": 3.7,
-        "trend": "Down",
-        "slope": "-0.0037",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_creditservices",
-        "group": "Other",
-        "ratio": 3.6,
-        "trend": "Down",
-        "slope": "-0.0071",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_shellcompanies",
-        "group": "Other",
-        "ratio": 1.8,
-        "trend": "Down",
-        "slope": "-0.0002",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_banksregional",
-        "group": "Other",
-        "ratio": 1.1,
-        "trend": "Down",
-        "slope": "-0.0005",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_agriculturalinputs",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_airportsairservices",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_aluminum",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_banksdiversified",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_beveragesbrewers",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_broadcasting",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_buildingmaterials",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_businessequipmentsupplies",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_closedendfunddebt",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_closedendfundequity",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_closedendfundforeign",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_cokingcoal",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_confectioners",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_copper",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_farmproducts",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_financialconglomerates",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_gambling",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_grocerystores",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "-0.0125",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_homeimprovementretail",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_infrastructureoperations",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_insurancediversified",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "-0.0143",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_insurancelife",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "-0.0077",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_insurancespecialty",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_lumberwoodproduction",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_luxurygoods",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "-0.0143",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_mortgagefinance",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_oilgasintegrated",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_oilgasrefiningmarketing",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_otherindustrialmetalsmining",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_otherpreciousmetalsmining",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_publishing",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_realestatediversified",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "-0.0500",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_recreationalvehicles",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "-0.0100",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_reitdiversified",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_reitmortgage",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_silver",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_solar",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_staffingemploymentservices",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "-0.0111",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_textilemanufacturing",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_thermalcoal",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_uranium",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_utilitiesdiversified",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_utilitiesregulatedelectric",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "-0.0029",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_utilitiesregulatedgas",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
-      },
-      {
-        "name": "ind_utilitiesrenewable",
-        "group": "Other",
-        "ratio": 0.0,
-        "trend": "Down",
-        "slope": "+0.0000",
-        "cat": "warn",
-        "badge": "ขาลง (หลีกเลี่ยง)"
       }
     ]
   },
@@ -1463,7 +140,7 @@
     {
       "ticker": "BIIB",
       "sector": "Healthcare",
-      "in_lead_sector": false,
+      "in_lead_sector": true,
       "score": 100,
       "close": 301.54,
       "pivot": 310.84,
@@ -1483,7 +160,7 @@
     {
       "ticker": "COST",
       "sector": "Consumer Defensive",
-      "in_lead_sector": false,
+      "in_lead_sector": true,
       "score": 100,
       "close": 1105.04,
       "pivot": 1118.45,
@@ -1503,7 +180,7 @@
     {
       "ticker": "LLY",
       "sector": "Healthcare",
-      "in_lead_sector": false,
+      "in_lead_sector": true,
       "score": 100,
       "close": 1424.07,
       "pivot": 1475.25,
@@ -1523,7 +200,7 @@
     {
       "ticker": "REGN",
       "sector": "Healthcare",
-      "in_lead_sector": false,
+      "in_lead_sector": true,
       "score": 100,
       "close": 1018.84,
       "pivot": 1022.69,
@@ -1543,7 +220,7 @@
     {
       "ticker": "UPS",
       "sector": "Industrials",
-      "in_lead_sector": false,
+      "in_lead_sector": true,
       "score": 100,
       "close": 119.1,
       "pivot": 121.3,
@@ -1563,7 +240,7 @@
     {
       "ticker": "GILD",
       "sector": "Healthcare",
-      "in_lead_sector": false,
+      "in_lead_sector": true,
       "score": 100,
       "close": 174.92,
       "pivot": 179.68,
@@ -1583,7 +260,7 @@
     {
       "ticker": "TMO",
       "sector": "Healthcare",
-      "in_lead_sector": false,
+      "in_lead_sector": true,
       "score": 100,
       "close": 705.92,
       "pivot": 727.56,
@@ -1603,7 +280,7 @@
     {
       "ticker": "ABBV",
       "sector": "Healthcare",
-      "in_lead_sector": false,
+      "in_lead_sector": true,
       "score": 100,
       "close": 289.55,
       "pivot": 302.98,
@@ -1623,7 +300,7 @@
     {
       "ticker": "URI",
       "sector": "Industrials",
-      "in_lead_sector": false,
+      "in_lead_sector": true,
       "score": 100,
       "close": 1137.73,
       "pivot": 1171.57,
@@ -1643,7 +320,7 @@
     {
       "ticker": "AMGN",
       "sector": "Healthcare",
-      "in_lead_sector": false,
+      "in_lead_sector": true,
       "score": 100,
       "close": 485.35,
       "pivot": 488.53,

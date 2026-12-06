@@ -116,6 +116,21 @@ def analyze_breadth() -> dict:
     }
 
 
+SEC_WORKSHEET_MAP = {
+    "sec_healthcare": "Healthcare",
+    "sec_technology": "Technology",
+    "sec_consumerdefensive": "Consumer Defensive",
+    "sec_communicationservices": "Communication Services",
+    "sec_industrials": "Industrials",
+    "sec_consumercyclical": "Consumer Cyclical",
+    "sec_realestate": "Real Estate",
+    "sec_energy": "Energy",
+    "sec_basicmaterials": "Basic Materials",
+    "sec_financial": "Financial",
+    "sec_utilities": "Utilities",
+}
+
+
 def analyze_uptrend() -> dict:
     ts = fetch_csv(UPTREND_TS_URL)
     ts["date"] = pd.to_datetime(ts["date"], errors="coerce")
@@ -126,7 +141,7 @@ def analyze_uptrend() -> dict:
     overall_trend = str(latest_all.get("trend", "up")).lower()
 
     sectors = []
-    for ws, grp in ts[ts["worksheet"].str.lower() != "all"].groupby("worksheet"):
+    for ws, grp in ts[ts["worksheet"].str.lower().isin(SEC_WORKSHEET_MAP.keys())].groupby("worksheet"):
         g = grp.dropna(subset=["date"]).sort_values("date")
         if g.empty:
             continue
@@ -134,7 +149,7 @@ def analyze_uptrend() -> dict:
         ratio = round(float(last["ratio"]) * 100, 1)
         slope = float(last["slope"]) if pd.notna(last.get("slope")) else 0.0
         trend = str(last.get("trend", "up")).lower()
-        name = str(ws).strip()
+        name = SEC_WORKSHEET_MAP[str(ws).strip().lower()]
         # Normalize sector naming
         cat = "normal"
         badge = "ปกติ (Up)" if trend == "up" else "อ่อนตัว"
